@@ -1,4 +1,4 @@
-# LogLens - find all your log problems fast
+# LogLens 
 
 LogLens is a command-line Python script that counts records in a CSV log file by log level. It is designed for undergraduate computing students and new technical interns who understand basic CSV files and have used a terminal. 
 
@@ -24,10 +24,6 @@ On some computers the Python launcher is `python3` or `py` instead of `python`. 
 2. Open a terminal and move into the cloned repository. 
 3. Run LogLens on the included sample data:
 
-## Using the program
-
-Run the following command after you have found the correct folder:
-
    ```bash
    python loglens.py --file data/sample_logs.csv --level ERROR
    ```
@@ -38,7 +34,34 @@ Run the following command after you have found the correct folder:
    Records matching ERROR: 2
    ```
 
-For detailed setup steps, see `docs/INSTALL.md`.
+## Using the program
+
+Run all commands from the repository root.
+
+  ```bash
+  python loglens.py --file <path-to-csv> [--level <LEVEL>]
+  ```
+  
+  - `--file` is **required**. It is the path to your CSV file.
+  - `--level` is optional. Use `INFO`, `WARN`, or `ERROR` (uppercase). If you leave it out, LogLens counts all records.
+  
+  To count all records:
+  
+  ```bash
+  python loglens.py --file data/sample_logs.csv
+  ```
+  
+  Expected output:
+  
+  ```text
+  Records matching ALL: 6
+  ```
+  
+  To see the valid command-line options:
+  
+  ```bash
+  python loglens.py --help
+  ```
 
 ## Input format
 LogLens reads a CSV file whose header row contains these column names, spelled exactly as shown:
