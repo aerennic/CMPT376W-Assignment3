@@ -16,7 +16,9 @@ You'll need:
 
 - **Python 3.10 or newer.** Check your version with:
 
-  ```bash python --version```
+  ```bash
+  python --version
+  ```
 
   > **Note:** On some computers the Python command is `python3` or `py` instead of `python`. Use whichever one works on your computer in every command below.
 
@@ -45,7 +47,9 @@ The **repository root** is the extracted folder that contains `loglens.py`. Run 
 
 In your terminal, go to that folder. Replace the path with the location where you extracted the files:
 
-```bash cd /path/to/loglens```
+```bash 
+cd /path/to/loglens
+```
 
 
 ## Step 3: Run LogLens
@@ -54,19 +58,28 @@ In your terminal, go to that folder. Replace the path with the location where yo
 
 Count only the `ERROR` records in the included sample file:
 
-```bash python loglens.py --file data/sample_logs.csv --level ERROR```
+```bash 
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
 
 Expected output:
 
-```textRecords matching ERROR: 2```
+```text
+Records matching ERROR: 2
+```
+
 
 To count all records, leave out `--level`:
 
-```bash python loglens.py --file data/sample_logs.csv```
+```bash
+python loglens.py --file data/sample_logs.csv
+```
 
 Expected output:
 
-```text Records matching ALL: 6```
+```text
+Records matching ALL: 6
+```
 
 If your output matches, LogLens is working.
 
@@ -74,13 +87,17 @@ If your output matches, LogLens is working.
 
 Replace `/path/to/your-log.csv` with the location of your file:
 
-```bash python loglens.py --file /path/to/your-log.csv --level ERROR```
+```bash 
+python loglens.py --file /path/to/your-log.csv --level ERROR
+```
 
 ### Command Options
 
 To see all command options, run:
 
-```bash python loglens.py --help```
+```bash 
+python loglens.py --help
+```
 
 ## Troubleshooting
 
