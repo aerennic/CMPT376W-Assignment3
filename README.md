@@ -6,11 +6,11 @@ LogLens runs locally on your computer. It reads your CSV but does not modify it.
 
 ## Contents
 
-- Requirements
-- Get started
-- Using the program
-- Input format
-- Getting Help
+- [Requirements](#requirements)
+- [Get started](#get-started)
+- [Using the program](#using-the-program)
+- [Input format](#input-format)
+- [Getting help](#getting-help)
 
 ## Requirements
 - Python **3.10 or newer**
@@ -20,8 +20,8 @@ On some computers the Python launcher is `python3` or `py` instead of `python`. 
   
 ## Get started
 
-1. Download the project from GitHub. Clone the repository onto your local computer. 
-2. Open a terminal and move into the cloned repository. 
+1. Download the project from GitHub: select **Code → Download ZIP**, then extract the ZIP file.
+2. Open a terminal and move into the extracted folder. This is the repository root, the folder that contains `loglens.py`.
 3. Run LogLens on the included sample data:
 
    ```bash
@@ -33,6 +33,8 @@ On some computers the Python launcher is `python3` or `py` instead of `python`. 
    ```text
    Records matching ERROR: 2
    ```
+   
+For detailed setup steps, see the [installation guide](docs/INSTALL.md).
 
 ## Using the program
 
@@ -70,9 +72,9 @@ LogLens reads a CSV file whose header row contains these column names, spelled e
 -  `level`
 -  `message`
 
-Accepted values for `level` are `INFO`, `WARN`, and `ERROR`. A sample file is included at `data/sample_logs.csv`
+Accepted values for `level` are `INFO`, `WARN`, and `ERROR`. A sample file is included at [`data/sample_logs.csv`](data/sample_logs.csv)
 
-## Getting Help
+## Getting help
 
 If something does not work, check the [troubleshooting section](docs/INSTALL.md#troubleshooting) of the installation guide first. If the problem continues, open an issue in this repository and describe:
 
