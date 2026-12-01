@@ -74,7 +74,7 @@ Accepted values for `level` are `INFO`, `WARN`, and `ERROR`. A sample file is in
 
 ## Getting Help
 
-If something doesn't work, check that you followed all steps in `INSTALL.md` first. If the problem continues, open an issue in this repository and describe:
+If something does not work, check the [troubleshooting section](docs/INSTALL.md#troubleshooting) of the installation guide first. If the problem continues, open an issue in this repository and describe:
 
 - the command you ran,
 - the error message you saw,
