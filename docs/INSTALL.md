@@ -125,5 +125,6 @@ Report the problem with a description of:
 
 1. The command you ran
 2. The output you saw
+3. Your Python version and operating system
 
 > **Warning:** Do not post private or sensitive log data publicly. Include only a small sample with sensitive values removed.
